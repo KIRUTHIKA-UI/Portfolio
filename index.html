@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TODO: replace "Your Name" everywhere in this file with your real name -->
+  <title>Your Name | Computer Science Student &amp; Aspiring Software Engineer</title>
+  <meta name="description" content="Portfolio of Your Name, a Computer Science and Engineering student and aspiring Software Engineer. Projects, skills, resume and contact." />
+  <meta name="theme-color" content="#0b0c10" />
+  <!-- Simple built-in tab icon (replace with your own favicon if you like) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0c10'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%238b7cf6'/%3E%3C/svg%3E" />
+
+  <!-- Fonts (only external request; remove these 3 lines to use system fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <!-- TODO: replace with your initials -->
+      <a class="nav__logo" href="#home" aria-label="Back to top">YN<span>.</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Main">
+        <a class="nav__link" href="#home">Home</a>
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#projects">Projects</a>
+        <a class="nav__link" href="#skills">Skills</a>
+        <a class="nav__link" href="#resume">Resume</a>
+        <a class="nav__link" href="#achievements">Achievements</a>
+        <a class="nav__link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME / HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow reveal">Hello, I'm</p>
+          <!-- TODO: your name -->
+          <h1 class="hero__name reveal" style="--delay:80ms">Your Name</h1>
+          <p class="hero__title reveal" style="--delay:160ms">
+            Computer Science and Engineering Student <span aria-hidden="true">|</span> Aspiring Software Engineer
+          </p>
+          <!-- TODO: edit this short introduction -->
+          <p class="hero__intro reveal" style="--delay:240ms">
+            I enjoy turning ideas into clean, working software. I'm building a strong
+            foundation in programming, web technologies and databases, and I'm looking
+            for opportunities to learn and contribute as a software engineer.
+          </p>
+          <div class="hero__actions reveal" style="--delay:320ms">
+            <a class="btn btn--primary" href="#projects">View Projects</a>
+            <a class="btn btn--ghost" href="#contact">Contact Me</a>
+          </div>
+
+          <!-- Social links: LinkedIn and GitHub only -->
+          <ul class="social reveal" style="--delay:400ms" aria-label="Social profiles">
+            <li>
+              <!-- TODO: your LinkedIn profile URL -->
+              <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <!-- TODO: your GitHub profile URL -->
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.57A12 12 0 0 0 12 .3"/></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Profile photo -->
+        <div class="hero__photo reveal" style="--delay:200ms">
+          <div class="photo-frame">
+            <!-- TODO: add your photo as "profile.jpg" next to this file, then
+                 replace the placeholder div below with:
+                 <img src="profile.jpg" alt="Portrait of Your Name" width="320" height="380" /> -->
+            <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+              <span>Your photo here</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">01 — About</p>
+          <h2>About Me</h2>
+        </header>
+
+        <div class="about__grid">
+          <!-- TODO: rewrite these paragraphs in your own words -->
+          <div class="about__text reveal">
+            <p>
+              I'm a Computer Science and Engineering student with a strong interest in
+              software development. I like understanding how things work under the hood
+              and writing code that is simple, readable and reliable.
+            </p>
+            <p>
+              My technical background covers programming in Python, Java and C, building
+              web pages with HTML, CSS and JavaScript, and working with SQL and PostgreSQL
+              databases. I also enjoy interface design and use Figma to plan and prototype
+              user experiences.
+            </p>
+            <p>
+              My goal is to grow into a well-rounded software engineer, working on
+              real products with a team I can learn from.
+            </p>
+          </div>
+
+          <dl class="facts reveal" style="--delay:120ms">
+            <div class="fact glass">
+              <dt>Education</dt>
+              <!-- TODO: degree, college and graduation year -->
+              <dd>B.E. / B.Tech in Computer Science and Engineering<br /><span class="muted">[College name] · [Start year] – [End year]</span></dd>
+            </div>
+            <div class="fact glass">
+              <dt>Interests</dt>
+              <dd>Software development, web technologies, databases, UI/UX design</dd>
+            </div>
+            <div class="fact glass">
+              <dt>Career goal</dt>
+              <dd>Software Engineer</dd>
+            </div>
+            <div class="fact glass">
+              <dt>Location</dt>
+              <!-- TODO -->
+              <dd>[City, Country]</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">02 — Projects</p>
+          <h2>Projects</h2>
+          <p class="section__lead">A selection of things I've built.</p>
+        </header>
+
+        <!--
+          HOW TO ADD A PROJECT
+          Copy one <article class="project">…</article> block and edit it.
+          For a preview image, put the image next to this file and replace the
+          <div class="project__preview">…</div> with:
+          <img class="project__preview" src="project-1.jpg" alt="Screenshot of …" loading="lazy" width="640" height="360" />
+        -->
+        <div class="projects__grid">
+          <article class="project glass reveal">
+            <div class="project__preview project__preview--a" role="img" aria-label="Project preview placeholder"><span>Preview image</span></div>
+            <div class="project__body">
+              <h3>[Project Title 1]</h3>
+              <p>[Short description: what the project does, the problem it solves, and your role in it.]</p>
+              <ul class="tags"><li>[Tech]</li><li>[Tech]</li><li>[Tech]</li></ul>
+              <a class="project__link" href="https://github.com/your-username/project-1" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="project glass reveal" style="--delay:100ms">
+            <div class="project__preview project__preview--b" role="img" aria-label="Project preview placeholder"><span>Preview image</span></div>
+            <div class="project__body">
+              <h3>[Project Title 2]</h3>
+              <p>[Short description: what the project does, the problem it solves, and your role in it.]</p>
+              <ul class="tags"><li>[Tech]</li><li>[Tech]</li><li>[Tech]</li></ul>
+              <a class="project__link" href="https://github.com/your-username/project-2" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="project glass reveal" style="--delay:200ms">
+            <div class="project__preview project__preview--c" role="img" aria-label="Project preview placeholder"><span>Preview image</span></div>
+            <div class="project__body">
+              <h3>[Project Title 3]</h3>
+              <p>[Short description: what the project does, the problem it solves, and your role in it.]</p>
+              <ul class="tags"><li>[Tech]</li><li>[Tech]</li><li>[Tech]</li></ul>
+              <a class="project__link" href="https://github.com/your-username/project-3" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">03 — Skills</p>
+          <h2>My Skills</h2>
+        </header>
+
+        <!-- TODO: each data-level (0–100) is a placeholder. Set your own honest levels. -->
+        <div class="skills__grid">
+          <article class="skill-card glass reveal">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>Programming Languages</h3>
+            <ul class="skill-list">
+              <li class="skill" data-level="70"><span class="skill__name">Python</span><div class="skill__bar"><i></i></div></li>
+              <li class="skill" data-level="70"><span class="skill__name">Java</span><div class="skill__bar"><i></i></div></li>
+              <li class="skill" data-level="70"><span class="skill__name">C</span><div class="skill__bar"><i></i></div></li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass reveal" style="--delay:80ms">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Web Technologies</h3>
+            <ul class="skill-list">
+              <li class="skill" data-level="70"><span class="skill__name">HTML</span><div class="skill__bar"><i></i></div></li>
+              <li class="skill" data-level="70"><span class="skill__name">CSS</span><div class="skill__bar"><i></i></div></li>
+              <li class="skill" data-level="70"><span class="skill__name">JavaScript</span><div class="skill__bar"><i></i></div></li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass reveal" style="--delay:160ms">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Database</h3>
+            <ul class="skill-list">
+              <li class="skill" data-level="70"><span class="skill__name">SQL</span><div class="skill__bar"><i></i></div></li>
+              <li class="skill" data-level="70"><span class="skill__name">PostgreSQL</span><div class="skill__bar"><i></i></div></li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass reveal" style="--delay:240ms">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Design Tools</h3>
+            <ul class="skill-list">
+              <li class="skill" data-level="70"><span class="skill__name">Figma</span><div class="skill__bar"><i></i></div></li>
+              <li class="skill" data-level="70"><span class="skill__name">UI/UX Design</span><div class="skill__bar"><i></i></div></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESUME ============ -->
+    <section class="section section--alt" id="resume">
+      <div class="container">
+        <div class="resume glass reveal">
+          <div>
+            <p class="eyebrow">04 — Resume</p>
+            <h2>Resume</h2>
+            <!-- TODO: edit your professional summary -->
+            <p class="resume__summary">
+              Computer Science and Engineering student with hands-on experience in
+              Python, Java, C, web development and SQL databases, plus an eye for
+              clean interface design. Looking for a software engineering internship
+              or entry-level role.
+            </p>
+          </div>
+          <!-- TODO: save your resume as "resume.pdf" next to this file -->
+          <a class="btn btn--primary btn--download" href="resume.pdf" download="Your-Name-Resume.pdf">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+            Download Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS & CERTIFICATIONS ============ -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">05 — Achievements</p>
+          <h2>Achievements &amp; Certifications</h2>
+          <p class="section__lead">Internships, certifications, workshops and achievements.</p>
+        </header>
+
+        <!--
+          HOW TO ADD AN ENTRY
+          Copy one <li class="timeline__item">…</li> block. The label can be:
+          Internship, Certification, Workshop or Achievement.
+          Remove the "View certificate" link if there is none.
+        -->
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__card glass">
+              <div class="timeline__meta"><span class="badge">Internship</span><time>[Month Year – Month Year]</time></div>
+              <h3>[Role] · [Company / Organisation]</h3>
+              <p>[One or two lines about what you worked on and learned.]</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__card glass">
+              <div class="timeline__meta"><span class="badge">Certification</span><time>[Month Year]</time></div>
+              <h3>[Certificate name] · [Issuer]</h3>
+              <p>[What the certification covers.]</p>
+              <a class="project__link" href="#" data-placeholder-link>View certificate <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__card glass">
+              <div class="timeline__meta"><span class="badge">Workshop</span><time>[Month Year]</time></div>
+              <h3>[Workshop title] · [Organiser]</h3>
+              <p>[What the workshop covered.]</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__card glass">
+              <div class="timeline__meta"><span class="badge">Achievement</span><time>[Month Year]</time></div>
+              <h3>[Achievement title]</h3>
+              <p>[Short description of the achievement.]</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">06 — Contact</p>
+          <h2>Get in Touch</h2>
+          <p class="section__lead">Have an opportunity or a question? I'd be glad to hear from you.</p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <p class="muted">Email</p>
+            <!-- TODO: your professional email (also update CONTACT_EMAIL in script.js) -->
+            <a class="contact__email" href="mailto:your.email@example.com">your.email@example.com</a>
+
+            <p class="muted contact__label">Profiles</p>
+            <ul class="social social--stack" aria-label="Social profiles">
+              <li>
+                <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.57A12 12 0 0 0 12 .3"/></svg>
+                  <span>GitHub</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Validation and sending are handled in script.js -->
+          <form class="form glass reveal" id="contactForm" style="--delay:120ms" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" maxlength="100" required />
+                <p class="field__error" id="nameError" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" maxlength="255" required />
+                <p class="field__error" id="emailError" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" maxlength="150" required />
+              <p class="field__error" id="subjectError" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" maxlength="1000" required></textarea>
+              <p class="field__error" id="messageError" aria-live="polite"></p>
+            </div>
+            <button class="btn btn--primary" type="submit">Contact Me</button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Your Name</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
